@@ -1,81 +1,58 @@
-<div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/tsyvm-header.png" alt="TsyVM"/>
-
-<a href="https://github.com/TsyVM">
-<img src="https://readme-typing-svg.demolab.com/?lines=Reverse+the+Binary.+Reconstruct+the+Architecture.;Build+it.+Break+it.+Understand+it.;Nothing+ships+unless+it%27s+proven.&font=Fira%20Code&center=true&width=700&height=45&color=38E090&vCenter=true&size=20&pause=1800" alt="Reverse the Binary. Reconstruct the Architecture."/>
-</a>
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-TsyVM-001010?style=for-the-badge&logo=github&logoColor=38E090)](https://github.com/TsyVM)
-[![TeamVanilla](https://img.shields.io/badge/Team-TeamVanilla-18B068?style=for-the-badge&labelColor=001010)](https://www.teamvanilla.org/)
-[![Rust](https://img.shields.io/badge/Rust-2021-18B068?style=for-the-badge&logo=rust&logoColor=38E090&labelColor=001010)](https://github.com/TsyVM/VanGUI-RS)
-[![C++23](https://img.shields.io/badge/C%2B%2B-23-18B068?style=for-the-badge&logo=cplusplus&logoColor=38E090&labelColor=001010)](#)
-
-</div>
-
-<br/>
-
-<img width="100%" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/title-about.png" alt="About"/>
-
 <p align="center">
-I'm a <b>game developer and reverse engineer</b> focused on understanding how software actually works.
-I build tools and libraries for <b>graphics, GUIs, runtime instrumentation, binary analysis, game modding and architecture recovery</b>
-in <b>C++23 and Rust</b>, with an emphasis on evidence, reproducibility and clean engineering.
+<a href="https://teamvanilla.dev"><img src="header.png" alt="TsyVM" width="100%"></a>
 </p>
 
-<br/>
-
-<img width="100%" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/title-libraries.png" alt="Libraries &amp; Tools"/>
-
 <p align="center">
-<a href="https://github.com/TsyVM/VanGUI"><img width="685" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/card-vangui.png" alt="VanGUI (C++)"/></a><a href="https://github.com/TsyVM/VanGUI-RS"><img width="75" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/card-vangui-rs.png" alt="VanGUI-RS (Rust)"/></a><br/>
-<a href="https://github.com/TsyVM/VanGFX"><img width="380" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/card-vangfx.png" alt="VanGFX"/></a><a href="https://github.com/TsyVM/VanHooks"><img width="380" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/card-vanhooks.png" alt="VanHooks"/></a><br/>
-<a href="https://github.com/TsyVM/Halo"><img width="380" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/card-halo.png" alt="Halo"/></a><a href="https://github.com/TsyVM/NiSuite"><img width="380" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/card-nisuite.png" alt="NiSuite"/></a>
+<img src="https://img.shields.io/badge/Reverse_the_Binary.-Reconstruct_the_Architecture.-18B068?style=for-the-badge&amp;labelColor=12382B" alt="Reverse the Binary. Reconstruct the Architecture."><br/>
+<a href="https://github.com/TeamVanillaRND"><img src="https://img.shields.io/badge/Owner_of_TeamVanilla-12382B?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMi41IDdsNSA0TDEyIDRsNC41IDcgNS00LTEuOCAxMC41SDQuM3pNNC4zIDE5aDE1LjR2Mkg0LjN6Ii8%2BPC9zdmc%2B" alt="Owner of TeamVanilla"></a>
+<a href="https://teamvanilla.dev"><img src="https://img.shields.io/badge/Website-12382B?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMTIgMmExMCAxMCAwIDEgMSAwIDIwIDEwIDEwIDAgMCAxIDAtMjB6TTQuMyAxMWgzLjhjLjEtMiAuNS0zLjggMS4yLTUuMkE4IDggMCAwIDAgNC4zIDExem0wIDJhOCA4IDAgMCAwIDUgNS4yQzguNiAxNi44IDguMiAxNSA4LjEgMTN6TTEyIDQuNWMtLjkgMS0xLjcgMy41LTEuOSA2LjVoMy44Yy0uMi0zLTEtNS41LTEuOS02LjV6TTEwLjEgMTNjLjIgMyAxIDUuNSAxLjkgNi41LjktMSAxLjctMy41IDEuOS02LjV6bTQuNi03LjJjLjcgMS40IDEuMSAzLjIgMS4yIDUuMmgzLjhhOCA4IDAgMCAwLTUtNS4yek0xNS45IDEzYy0uMSAyLS41IDMuOC0xLjIgNS4yYTggOCAwIDAgMCA1LTUuMnoiLz48L3N2Zz4%3D" alt="teamvanilla.dev"></a>
+<a href="https://discord.gg/SjUA2rJz4c"><img src="https://img.shields.io/badge/Discord-12382B?style=for-the-badge&amp;logo=discord&amp;logoColor=3DE39A" alt="Discord"></a>
+<a href="https://x.com/HomeOfVanilla"><img src="https://img.shields.io/badge/HomeOfVanilla-12382B?style=for-the-badge&amp;logo=x&amp;logoColor=3DE39A" alt="@HomeOfVanilla on X"></a>
 </p>
 
-<br/>
-
-<img width="100%" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/title-sdks.png" alt="SDKs"/>
+<h3 align="center">What I do</h3>
 
 <p align="center">
-<a href="https://github.com/TsyVM/MWSDK"><img width="380" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/card-mwsdk.png" alt="MWSDK"/></a><a href="https://github.com/TsyVM/sa-sdk"><img width="380" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/card-sa-sdk.png" alt="sa-sdk"/></a><br/>
-<a href="https://github.com/TsyVM/DCSDK"><img width="380" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/card-dcsdk.png" alt="DCSDK"/></a><a href="https://github.com/TsyVM/DonutsSDK"><img width="380" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/card-donutssdk.png" alt="DonutsSDK"/></a>
+<img src="https://img.shields.io/badge/Reverse_Engineering-12382B?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNOC41IDEuNWgyVjVoM1YxLjVoMlY1SDE3YTIgMiAwIDAgMSAyIDJ2MS41aDMuNXYySDE5djNoMy41djJIMTlWMTdhMiAyIDAgMCAxLTIgMmgtMS41djMuNWgtMlYxOWgtM3YzLjVoLTJWMTlIN2EyIDIgMCAwIDEtMi0ydi0xLjVIMS41di0ySDV2LTNIMS41di0ySDVWN2EyIDIgMCAwIDEgMi0yaDEuNXpNOC41IDguNXY3aDd2LTd6Ii8%2BPC9zdmc%2B" alt="Reverse Engineering">
+<img src="https://img.shields.io/badge/Game_Development-12382B?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNNyA2aDEwYTUgNSAwIDAgMSA1IDUuNGwtLjUgNC45YTIuOSAyLjkgMCAwIDEtNS4yIDEuNEwxNC44IDE2SDkuMmwtMS41IDEuN2EyLjkgMi45IDAgMCAxLTUuMi0xLjRMMiAxMS40QTUgNSAwIDAgMSA3IDZ6bS4yIDIuNnYxLjdINS41djEuOGgxLjd2MS43SDl2LTEuN2gxLjd2LTEuOEg5VjguNnpNMTUuMiAxMmExLjIgMS4yIDAgMSAwIDAgMi40IDEuMiAxLjIgMCAwIDAgMC0yLjR6bTIuNC0zYTEuMiAxLjIgMCAxIDAgMCAyLjQgMS4yIDEuMiAwIDAgMCAwLTIuNHoiLz48L3N2Zz4%3D" alt="Game Development">
+<img src="https://img.shields.io/badge/Game_Design-12382B?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMyAxN3Y0aDRMMTcuOCAxMC4ybC00LTR6TTIwLjcgNy4zYTEuMiAxLjIgMCAwIDAgMC0xLjdsLTIuMy0yLjNhMS4yIDEuMiAwIDAgMC0xLjcgMGwtMS43IDEuNyA0IDR6Ii8%2BPC9zdmc%2B" alt="Game Design">
+<img src="https://img.shields.io/badge/Mod_Making-12382B?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNOS41IDQuNWEyLjUgMi41IDAgMCAxIDUgMFY2SDE4YTEgMSAwIDAgMSAxIDF2My41aC41YTIuNSAyLjUgMCAwIDEgMCA1SDE5VjIwYTEgMSAwIDAgMS0xIDFoLTMuOHYtMWEyLjIgMi4yIDAgMCAwLTQuNCAwdjFINmExIDEgMCAwIDEtMS0xdi00aDFhMi4yIDIuMiAwIDAgMCAwLTQuNEg1VjdhMSAxIDAgMCAxIDEtMWgzLjV6Ii8%2BPC9zdmc%2B" alt="Mod Making">
 </p>
 
-<br/>
-
-<img width="100%" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/title-encyclopedias.png" alt="Encyclopedias"/>
+<h3 align="center">The Van* family and NiTools</h3>
 
 <p align="center">
-<a href="https://github.com/TsyVM/MWEncyclopedia"><img width="380" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/card-mwencyclopedia.png" alt="MWEncyclopedia"/></a><a href="https://github.com/TsyVM/SAEncyclopedia"><img width="380" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/card-saencyclopedia.png" alt="SAEncyclopedia"/></a><br/>
-<a href="https://github.com/TsyVM/DCEncyclopedia"><img width="380" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/card-dcencyclopedia.png" alt="DCEncyclopedia"/></a><a href="https://github.com/TsyVM/HnREncyclopedia"><img width="380" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/card-hnrencyclopedia.png" alt="HnREncyclopedia"/></a>
+<a href="https://github.com/TsyVM/VanGUI"><img src="https://img.shields.io/badge/VanGUI-C%2B%2B23-18B068?style=for-the-badge&amp;labelColor=12382B&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMy41IDMuNWgxN0ExLjUgMS41IDAgMCAxIDIyIDV2MTRhMS41IDEuNSAwIDAgMS0xLjUgMS41aC0xN0ExLjUgMS41IDAgMCAxIDIgMTlWNWExLjUgMS41IDAgMCAxIDEuNS0xLjV6TTQuNSA5djloMTVWOXpNNSA1LjN2MS42aDEuNlY1LjN6bTMgMHYxLjZoMS42VjUuM3oiLz48L3N2Zz4%3D" alt="VanGUI: C++23"></a>
+<a href="https://github.com/TsyVM/VanGUI-RS"><img src="https://img.shields.io/badge/VanGUI--RS-Rust-18B068?style=for-the-badge&amp;labelColor=12382B&amp;logo=rust&amp;logoColor=3DE39A" alt="VanGUI-RS: Rust"></a>
+<a href="https://github.com/TsyVM/VanGFX"><img src="https://img.shields.io/badge/VanGFX-C%2B%2B23-18B068?style=for-the-badge&amp;labelColor=12382B&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMTIgMS44bDguNiA0LjhMMTIgMTEuNCAzLjQgNi42eiIvPjxwYXRoIGQ9Ik0yLjYgOC4ybDguNSA0Ljh2OS4ybC04LjUtNC44eiIvPjxwYXRoIGQ9Ik0yMS40IDguMmwtOC41IDQuOHY5LjJsOC41LTQuOHoiLz48L3N2Zz4%3D" alt="VanGFX: C++23"></a>
+<a href="https://github.com/TsyVM/VanHooks"><img src="https://img.shields.io/badge/VanHooks-C%2B%2B23-18B068?style=for-the-badge&amp;labelColor=12382B&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMTUgMS41YTIuOSAyLjkgMCAwIDEgMS40IDUuNHY4LjZhNi43IDYuNyAwIDAgMS0xMy40IDBWMTFsNS4yIDQuNkg1LjlhMy44IDMuOCAwIDAgMCA3LjYtLjFWNi45QTIuOSAyLjkgMCAwIDEgMTUgMS41em0wIDEuOWExIDEgMCAxIDAgMCAyIDEgMSAwIDAgMCAwLTJ6Ii8%2BPC9zdmc%2B" alt="VanHooks: C++23"></a><br/>
+<a href="https://teamvanilla.dev/vansuite.html"><img src="https://img.shields.io/badge/VanSuite-C%2B%2B23-18B068?style=for-the-badge&amp;labelColor=12382B&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNOC42IDUuNEwyIDEybDYuNiA2LjYgMS45LTEuOUw1LjggMTJsNC43LTQuN3pNMTUuNCA1LjRMMjIgMTJsLTYuNiA2LjYtMS45LTEuOSA0LjctNC43LTQuNy00Ljd6Ii8%2BPC9zdmc%2B" alt="VanSuite: C++23"></a>
+<a href="https://teamvanilla.dev/vantools.html"><img src="https://img.shields.io/badge/VanTools-C%2B%2B-18B068?style=for-the-badge&amp;labelColor=12382B&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMjEuNiA2LjhhNS42IDUuNiAwIDAgMS03LjYgNS4ybC03IDcuNmEyLjMgMi4zIDAgMCAxLTMuMy0zLjNsNy42LTdBNS42IDUuNiAwIDAgMSAxOCAyLjJsLTMuMyAzLjMuNiAzLjIgMy4yLjYgMy0zLjJ6Ii8%2BPC9zdmc%2B" alt="VanTools: C++"></a>
+<a href="https://teamvanilla.dev/libraries/vanquest.html"><img src="https://img.shields.io/badge/VanQuest-C%2B%2B-18B068?style=for-the-badge&amp;labelColor=12382B&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMTIgMS44bDguNSAzLjJ2Ni42YzAgNS4yLTMuNSA4LjktOC41IDEwLjctNS0xLjgtOC41LTUuNS04LjUtMTAuN1Y1ek0xMC45IDE2bDYtNi0xLjctMS43LTQuMyA0LjMtMi4xLTIuMUw3LjEgMTIuMnoiLz48L3N2Zz4%3D" alt="VanQuest: C++"></a>
+<a href="https://teamvanilla.dev/nitools/"><img src="https://img.shields.io/badge/NiTools-Web-18B068?style=for-the-badge&amp;labelColor=12382B&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNNiAxLjhoOC4yTDIwIDcuNnYxMy4xYTEuNSAxLjUgMCAwIDEtMS41IDEuNUg2YTEuNSAxLjUgMCAwIDEtMS41LTEuNVYzLjNBMS41IDEuNSAwIDAgMSA2IDEuOHpNMTMuMiAzLjZ2NWg1ek03LjggMTEuNXYxLjhoOC44di0xLjh6bTAgNHYxLjhoOC44di0xLjh6Ii8%2BPC9zdmc%2B" alt="NiTools: Web"></a>
 </p>
 
-<br/>
+<h3 align="center">Encyclopedias</h3>
 
-<img width="100%" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/divider-1.png"/>
+<p align="center">
+<a href="https://github.com/TsyVM/MWEncyclopedia"><img src="https://img.shields.io/badge/Most_Wanted-12382B?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNNC44IDEwLjVMNi43IDZBMi42IDIuNiAwIDAgMSA5IDQuNWg2QTIuNiAyLjYgMCAwIDEgMTcuMyA2bDEuOSA0LjVBMi41IDIuNSAwIDAgMSAyMS41IDEzdjdoLTMuM3YtMkg1Ljh2MkgyLjV2LTdhMi41IDIuNSAwIDAgMSAyLjMtMi41em0yLjctLjFoOUwxNS4yIDcuM2EuOC44IDAgMCAwLS43LS41aC01YS44LjggMCAwIDAtLjcuNXpNNi4zIDEyLjdhMS41IDEuNSAwIDEgMCAwIDMgMS41IDEuNSAwIDAgMCAwLTN6bTExLjQgMGExLjUgMS41IDAgMSAwIDAgMyAxLjUgMS41IDAgMCAwIDAtM3oiLz48L3N2Zz4%3D" alt="MWEncyclopedia: Need for Speed: Most Wanted"></a>
+<a href="https://github.com/TsyVM/SAEncyclopedia"><img src="https://img.shields.io/badge/San_Andreas-12382B?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMTEuMiA4LjVjMS4yIDQuMyAxLjIgOS0uNCAxMy43aDMuNmMxLjItNC44LjgtOS42LS45LTEzLjd6Ii8%2BPHBhdGggZD0iTTEyLjUgOS4yQzkgNi42IDQuNiA3LjQgMiAxMi42YzMuNy0yLjIgNy40LTIgMTAuNS0zLjR6Ii8%2BPHBhdGggZD0iTTEyLjUgOS4yQzEwLjggNC44IDYuOCAzIDIuOSA0LjVjMy45LjggNi44IDIuMyA5LjYgNC43eiIvPjxwYXRoIGQ9Ik0xMi4yIDkuMmMzLjUtMi42IDcuNy0xLjggMTAuMSAzLjQtMy42LTIuMi03LjItMi0xMC4xLTMuNHoiLz48cGF0aCBkPSJNMTIuMiA5LjJjMS43LTQuNCA1LjYtNi4yIDkuNC00LjctMy44LjgtNi43IDIuMy05LjQgNC43eiIvPjxwYXRoIGQ9Ik0xMi4zIDkuMmMtMS42LTIuOS0xLTUuOSAxLjUtNy45LjcgMyAuMiA1LjUtMS41IDcuOXoiLz48L3N2Zz4%3D" alt="SAEncyclopedia: Grand Theft Auto: San Andreas"></a>
+<a href="https://github.com/TsyVM/HnREncyclopedia"><img src="https://img.shields.io/badge/Hit_%26_Run-12382B?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMTIgMmExMCAxMCAwIDEgMCAwIDIwIDEwIDEwIDAgMCAwIDAtMjB6bTAgNi42YTMuNCAzLjQgMCAxIDEgMCA2LjggMy40IDMuNCAwIDAgMSAwLTYuOHpNNi4yIDguMmwxLjMtMS4zIDEuNSAxLjUtMS4zIDEuM3pNMTUuMiA1LjJsMiAuOC0uNyAxLjgtMi0uOHpNMTcuNiAxMS4yaDEuOXYyaC0xLjl6TTUgMTMuNmwxLjktLjUuNSAyLTEuOS41ek0xMC4yIDE4bDEuOS0uNC40IDEuOS0xLjkuNHpNMTUuNiAxNi4ybDEuMyAxLjQtMS40IDEuMy0xLjMtMS40eiIvPjwvc3ZnPg%3D%3D" alt="HnREncyclopedia: The Simpsons: Hit &amp; Run"></a>
+<a href="https://github.com/TsyVM/DCEncyclopedia"><img src="https://img.shields.io/badge/Drift_City-12382B?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMTIgMmExMCAxMCAwIDEgMCAwIDIwIDEwIDEwIDAgMCAwIDAtMjB6bTAgMi41OTk5OTk5OTk5OTk5OTk2YTcuNCA3LjQgMCAxIDEgMCAxNC44IDcuNCA3LjQgMCAwIDEgMC0xNC44eiIvPjxwYXRoIGQ9Ik01LjIgMTAuMmgxMy42djIuNmgtNC40bC0xIDYuMmgtMi44bC0xLTYuMkg1LjJ6Ii8%2BPC9zdmc%2B" alt="DCEncyclopedia: Drift City"></a>
+</p>
 
-<div align="center">
+<h3 align="center">Games</h3>
 
-<a href="https://www.teamvanilla.org/">
-<img width="420" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/teamvanilla-logo.png" alt="Team Vanilla"/>
-</a>
+<p align="center">
+<a href="https://github.com/TsyVM/OpenSF-Client"><img src="https://img.shields.io/badge/Soldier_Front_Legacy-12382B?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMTIgMy40MDAwMDAwMDAwMDAwMDA0YTguNiA4LjYgMCAxIDAgMCAxNy4yIDguNiA4LjYgMCAwIDAgMC0xNy4yem0wIDIuMzk5OTk5OTk5OTk5OTk5NWE2LjIgNi4yIDAgMSAxIDAgMTIuNCA2LjIgNi4yIDAgMCAxIDAtMTIuNHoiLz48cGF0aCBkPSJNMTAuOS44aDIuMnY2aC0yLjJ6TTEwLjkgMTcuMmgyLjJ2NmgtMi4yek0uOCAxMC45aDZ2Mi4yaC02ek0xNy4yIDEwLjloNnYyLjJoLTZ6TTEwLjkgMTAuOWgyLjJ2Mi4yaC0yLjJ6Ii8%2BPC9zdmc%2B" alt="Soldier Front Legacy"></a>
+<a href="https://github.com/TsyVM/Gearhead-Garage"><img src="https://img.shields.io/badge/Gearhead_Garage-12382B?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMTAuMSA0LjJMMTAuNCAxLjNMMTMuNiAxLjNMMTMuOSA0LjJMMTYuMiA1LjJMMTguNCAzLjNMMjAuNyA1LjZMMTguOCA3LjhMMTkuOCAxMC4xTDIyLjcgMTAuNEwyMi43IDEzLjZMMTkuOCAxMy45TDE4LjggMTYuMkwyMC43IDE4LjRMMTguNCAyMC43TDE2LjIgMTguOEwxMy45IDE5LjhMMTMuNiAyMi43TDEwLjQgMjIuN0wxMC4xIDE5LjhMNy44IDE4LjhMNS42IDIwLjdMMy4zIDE4LjRMNS4yIDE2LjJMNC4yIDEzLjlMMS4zIDEzLjZMMS4zIDEwLjRMNC4yIDEwLjFMNS4yIDcuOEwzLjMgNS42TDUuNiAzLjNMNy44IDUuMnpNMTIgOC42YTMuNCAzLjQgMCAxIDAgMCA2LjggMy40IDMuNCAwIDAgMCAwLTYuOHoiLz48L3N2Zz4%3D" alt="Gearhead Garage"></a>
+<a href="https://vanillacity.me/"><img src="https://img.shields.io/badge/VanillaCity-12382B?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNERTM5QSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMyAyLjVsNS4yIDMuOGExMyAxMyAwIDAgMSA3LjYgMEwyMSAyLjVWMTNjMCA1LTQgOC41LTkgOC41UzMgMTggMyAxM3pNOC4zIDExYTEuNSAxLjcgMCAxIDAgMCAzLjQgMS41IDEuNyAwIDAgMCAwLTMuNHptNy40IDBhMS41IDEuNyAwIDEgMCAwIDMuNCAxLjUgMS43IDAgMCAwIDAtMy40ek0xMC42IDE2bDEuNCAxLjYgMS40LTEuNnoiLz48L3N2Zz4%3D" alt="VanillaCity"></a>
+</p>
 
-A lot of my work is developed under **TeamVanilla**: reverse-engineering infrastructure,<br/>game development tools, SDKs, graphics technology and research projects.
+<h3 align="center">Languages</h3>
 
-### *Reverse the Binary. Reconstruct the Architecture.*
+<p align="center">
+<img src="https://skillicons.dev/icons?i=cpp,rust,cs,py,js,php" alt="C++, Rust, C#, Python, JavaScript, PHP" height="44">
+</p>
 
-<a href="https://www.teamvanilla.org/">
-<img src="https://img.shields.io/badge/TeamVanilla-Visit%20Website-18B068?style=for-the-badge&labelColor=001010"/>
-</a>
-
-<br/><br/>
-
-<img width="72" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/tv-logo.png" alt="TV"/>
-
-<sub>🐈 A laptop, a cat, and a smoke.</sub>
-
-</div>
-
-<img width="100%" src="https://raw.githubusercontent.com/TsyVM/TsyVM/main/divider-4.png"/>
+<p align="center"><i>“Live for tomorrow. Die for yesterday.”</i></p>
